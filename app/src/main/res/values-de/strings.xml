@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Müllalarm</string>
+
+    <!-- Navigation -->
+    <string name="nav_upcoming">Anstehend</string>
+    <string name="nav_types">Mülltypen</string>
+    <string name="nav_settings">Einstellungen</string>
+
+    <!-- Upcoming list -->
+    <string name="upcoming_title">Anstehende Abholungen</string>
+    <string name="upcoming_empty">Noch keine Termine eingetragen.</string>
+    <string name="upcoming_add_date">Termin hinzufügen</string>
+    <string name="upcoming_show_all">Alle anzeigen</string>
+    <string name="put_out_yes">Rausstellen</string>
+    <string name="put_out_no">Kein Rausstellen nötig</string>
+    <string name="delete">Löschen</string>
+    <string name="edit">Bearbeiten</string>
+    <string name="delete_date_confirm_title">Termin löschen?</string>
+    <string name="delete_date_confirm_text">Dieser Termin wird endgültig gelöscht.</string>
+
+    <!-- CSV import -->
+    <string name="csv_import_action">CSV importieren</string>
+    <string name="csv_import_title">CSV importieren</string>
+    <string name="csv_import_format_hint">Eine Zeile pro Termin: Datum,Mülltyp\n\nBeispiel:\n26.08.2026,Restmüll\n27.08.2026,Biomüll\n\nDer Mülltyp muss genau einem bereits angelegten Typ entsprechen (siehe „Mülltypen“). Die erste Zeile darf eine Kopfzeile sein.</string>
+    <string name="csv_import_pick_file">Datei wählen</string>
+    <string name="csv_import_read_failed">Datei konnte nicht gelesen werden.</string>
+    <string name="csv_import_result_title">Import abgeschlossen</string>
+    <string name="csv_import_result_summary">%1$d Termine importiert.</string>
+    <string name="csv_import_skipped_duplicates">%1$d bereits vorhanden (übersprungen).</string>
+    <string name="csv_import_errors_header">Nicht importiert:</string>
+    <string name="csv_import_error_line">Zeile %1$d: %2$s</string>
+
+    <!-- Add/Edit date -->
+    <string name="add_date_title">Termin hinzufügen</string>
+    <string name="edit_date_title">Termin bearbeiten</string>
+    <string name="label_date">Datum</string>
+    <string name="label_type">Mülltyp</string>
+    <string name="pick_date">Datum wählen</string>
+    <string name="pick_type">Mülltyp wählen</string>
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="ok">OK</string>
+    <string name="no_types_hint">Zuerst unter „Mülltypen“ einen Typ anlegen.</string>
+    <string name="date_already_exists">Für diesen Mülltyp gibt es an diesem Tag bereits einen Termin.</string>
+
+    <!-- Manage types -->
+    <string name="types_title">Mülltypen</string>
+    <string name="types_empty">Noch keine Mülltypen angelegt.</string>
+    <string name="add_type">Typ hinzufügen</string>
+    <string name="add_type_title">Typ hinzufügen</string>
+    <string name="edit_type_title">Typ bearbeiten</string>
+    <string name="label_name">Name</string>
+    <string name="label_requires_put_out">Muss rausgestellt werden</string>
+    <string name="label_color">Farbe</string>
+    <string name="delete_type_in_use">Dieser Typ wird noch von Terminen verwendet und kann nicht gelöscht werden.</string>
+    <string name="delete_type_confirm_title">Typ löschen?</string>
+    <string name="delete_type_confirm_text">Dieser Mülltyp wird endgültig gelöscht.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_notification_time">Erinnerungszeit am Vorabend</string>
+    <string name="settings_notification_time_hint">Uhrzeit, zu der die Erinnerung am Abend vor der Abholung kommt.</string>
+    <string name="settings_permissions_title">Berechtigungen</string>
+    <string name="settings_notification_permission_missing">Benachrichtigungen sind nicht erlaubt. Bitte in den Systemeinstellungen aktivieren.</string>
+    <string name="settings_exact_alarm_permission_missing">Genaue Alarme sind nicht erlaubt. Bitte in den Systemeinstellungen aktivieren, sonst kommt die Erinnerung eventuell zu spät.</string>
+    <string name="settings_open_system_settings">Systemeinstellungen öffnen</string>
+    <string name="settings_language_title">Sprache</string>
+    <string name="settings_language_hint">Sprache, die in der gesamten App verwendet wird.</string>
+
+    <!-- Notification content -->
+    <string name="notification_channel_name">Müllerinnerung</string>
+    <string name="notification_channel_description">Erinnerungen am Vorabend der Müllabholung</string>
+    <string name="notification_title_put_out">%1$s morgen früh</string>
+    <string name="notification_text_put_out">Heute Abend rausstellen!</string>
+    <string name="notification_title_no_put_out">%1$s wird morgen abgeholt</string>
+    <string name="notification_text_no_put_out">Kein Rausstellen nötig.</string>
+</resources>

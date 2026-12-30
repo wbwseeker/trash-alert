@@ -1,0 +1,19 @@
+# Gradle / Kotlin build output
+.gradle/
+build/
+.kotlin/
+
+# Local, machine-specific configuration
+local.properties
+.claude/settings.local.json
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Debug artefacts
+screenshot*.png
+*.apk

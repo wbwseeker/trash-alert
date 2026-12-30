@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Soplarm</string>
+
+    <!-- Navigation -->
+    <string name="nav_upcoming">Kommande</string>
+    <string name="nav_types">Avfallstyper</string>
+    <string name="nav_settings">Inställningar</string>
+
+    <!-- Upcoming list -->
+    <string name="upcoming_title">Kommande hämtningar</string>
+    <string name="upcoming_empty">Inga hämtningar tillagda än.</string>
+    <string name="upcoming_add_date">Lägg till hämtning</string>
+    <string name="upcoming_show_all">Visa alla</string>
+    <string name="put_out_yes">Ställ ut</string>
+    <string name="put_out_no">Behöver inte ställas ut</string>
+    <string name="delete">Ta bort</string>
+    <string name="edit">Redigera</string>
+    <string name="delete_date_confirm_title">Ta bort hämtning?</string>
+    <string name="delete_date_confirm_text">Denna hämtning tas bort permanent.</string>
+
+    <!-- CSV import -->
+    <string name="csv_import_action">Importera CSV</string>
+    <string name="csv_import_title">Importera CSV</string>
+    <string name="csv_import_format_hint">En rad per hämtning: Datum,Avfallstyp\n\nExempel:\n2026-08-26,Restavfall\n2026-08-27,Matavfall\n\nAvfallstypen måste exakt matcha en typ du redan skapat (se "Avfallstyper"). Första raden får vara en rubrikrad.</string>
+    <string name="csv_import_pick_file">Välj fil</string>
+    <string name="csv_import_read_failed">Filen kunde inte läsas.</string>
+    <string name="csv_import_result_title">Import klar</string>
+    <string name="csv_import_result_summary">%1$d hämtningar importerade.</string>
+    <string name="csv_import_skipped_duplicates">%1$d fanns redan (hoppades över).</string>
+    <string name="csv_import_errors_header">Importerades inte:</string>
+    <string name="csv_import_error_line">Rad %1$d: %2$s</string>
+
+    <!-- Add/Edit date -->
+    <string name="add_date_title">Lägg till hämtning</string>
+    <string name="edit_date_title">Redigera hämtning</string>
+    <string name="label_date">Datum</string>
+    <string name="label_type">Avfallstyp</string>
+    <string name="pick_date">Välj datum</string>
+    <string name="pick_type">Välj avfallstyp</string>
+    <string name="save">Spara</string>
+    <string name="cancel">Avbryt</string>
+    <string name="ok">OK</string>
+    <string name="no_types_hint">Skapa först en typ under "Avfallstyper".</string>
+    <string name="date_already_exists">Det finns redan en hämtning för denna avfallstyp på denna dag.</string>
+
+    <!-- Manage types -->
+    <string name="types_title">Avfallstyper</string>
+    <string name="types_empty">Inga avfallstyper tillagda än.</string>
+    <string name="add_type">Lägg till typ</string>
+    <string name="add_type_title">Lägg till typ</string>
+    <string name="edit_type_title">Redigera typ</string>
+    <string name="label_name">Namn</string>
+    <string name="label_requires_put_out">Måste ställas ut</string>
+    <string name="label_color">Färg</string>
+    <string name="delete_type_in_use">Denna typ används fortfarande av hämtningar och kan inte tas bort.</string>
+    <string name="delete_type_confirm_title">Ta bort typ?</string>
+    <string name="delete_type_confirm_text">Denna avfallstyp tas bort permanent.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Inställningar</string>
+    <string name="settings_notification_time">Påminnelsetid kvällen innan</string>
+    <string name="settings_notification_time_hint">Tid då påminnelsen kommer kvällen innan hämtning.</string>
+    <string name="settings_permissions_title">Behörigheter</string>
+    <string name="settings_notification_permission_missing">Aviseringar är inte tillåtna. Aktivera dem i systeminställningarna.</string>
+    <string name="settings_exact_alarm_permission_missing">Exakta alarm är inte tillåtna. Aktivera dem i systeminställningarna, annars kan påminnelsen komma för sent.</string>
+    <string name="settings_open_system_settings">Öppna systeminställningar</string>
+    <string name="settings_language_title">Språk</string>
+    <string name="settings_language_hint">Språk som används i hela appen.</string>
+
+    <!-- Notification content -->
+    <string name="notification_channel_name">Sopalarm</string>
+    <string name="notification_channel_description">Påminnelser kvällen innan sophämtning</string>
+    <string name="notification_title_put_out">%1$s imorgon bitti</string>
+    <string name="notification_text_put_out">Ställ ut ikväll!</string>
+    <string name="notification_title_no_put_out">%1$s hämtas imorgon</string>
+    <string name="notification_text_no_put_out">Behöver inte ställas ut.</string>
+</resources>

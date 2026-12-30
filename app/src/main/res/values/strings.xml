@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trash Alert</string>
+
+    <!-- Navigation -->
+    <string name="nav_upcoming">Upcoming</string>
+    <string name="nav_types">Trash Types</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Upcoming list -->
+    <string name="upcoming_title">Upcoming Pickups</string>
+    <string name="upcoming_empty">No pickups added yet.</string>
+    <string name="upcoming_add_date">Add pickup</string>
+    <string name="upcoming_show_all">Show all</string>
+    <string name="put_out_yes">Put out</string>
+    <string name="put_out_no">No need to put out</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="delete_date_confirm_title">Delete pickup?</string>
+    <string name="delete_date_confirm_text">This pickup will be permanently deleted.</string>
+
+    <!-- CSV import -->
+    <string name="csv_import_action">Import CSV</string>
+    <string name="csv_import_title">Import CSV</string>
+    <string name="csv_import_format_hint">One line per pickup: Date,Trash type\n\nExample:\n2026-08-26,General waste\n2026-08-27,Organic waste\n\nThe trash type must exactly match a type you\'ve already created (see "Trash Types"). The first line may be a header row.</string>
+    <string name="csv_import_pick_file">Choose file</string>
+    <string name="csv_import_read_failed">The file could not be read.</string>
+    <string name="csv_import_result_title">Import complete</string>
+    <string name="csv_import_result_summary">%1$d pickups imported.</string>
+    <string name="csv_import_skipped_duplicates">%1$d already existed (skipped).</string>
+    <string name="csv_import_errors_header">Not imported:</string>
+    <string name="csv_import_error_line">Line %1$d: %2$s</string>
+
+    <!-- Add/Edit date -->
+    <string name="add_date_title">Add pickup</string>
+    <string name="edit_date_title">Edit pickup</string>
+    <string name="label_date">Date</string>
+    <string name="label_type">Trash type</string>
+    <string name="pick_date">Choose date</string>
+    <string name="pick_type">Choose trash type</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="no_types_hint">First create a type under "Trash Types".</string>
+    <string name="date_already_exists">There\'s already a pickup for this trash type on this day.</string>
+
+    <!-- Manage types -->
+    <string name="types_title">Trash Types</string>
+    <string name="types_empty">No trash types added yet.</string>
+    <string name="add_type">Add type</string>
+    <string name="add_type_title">Add type</string>
+    <string name="edit_type_title">Edit type</string>
+    <string name="label_name">Name</string>
+    <string name="label_requires_put_out">Needs to be put out</string>
+    <string name="label_color">Color</string>
+    <string name="delete_type_in_use">This type is still used by pickups and can\'t be deleted.</string>
+    <string name="delete_type_confirm_title">Delete type?</string>
+    <string name="delete_type_confirm_text">This trash type will be permanently deleted.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_notification_time">Reminder time the evening before</string>
+    <string name="settings_notification_time_hint">Time at which the reminder arrives the evening before pickup.</string>
+    <string name="settings_permissions_title">Permissions</string>
+    <string name="settings_notification_permission_missing">Notifications are not allowed. Please enable them in the system settings.</string>
+    <string name="settings_exact_alarm_permission_missing">Exact alarms are not allowed. Please enable them in the system settings, otherwise the reminder may arrive late.</string>
+    <string name="settings_open_system_settings">Open system settings</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_hint">Language used throughout the app.</string>
+
+    <!-- Notification content -->
+    <string name="notification_channel_name">Trash reminder</string>
+    <string name="notification_channel_description">Reminders the evening before trash pickup</string>
+    <string name="notification_title_put_out">%1$s tomorrow morning</string>
+    <string name="notification_text_put_out">Put it out tonight!</string>
+    <string name="notification_title_no_put_out">%1$s is being picked up tomorrow</string>
+    <string name="notification_text_no_put_out">No need to put it out.</string>
+</resources>
