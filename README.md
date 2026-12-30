@@ -36,7 +36,8 @@ Datum,Art
 
 Typing a year of dates is tedious, so the repo ships a [Claude Code](https://claude.com/claude-code) skill, `berlin-abfuhrkalender`, in `.claude/skills/`. It is picked up automatically when you open this repository in Claude Code.
 
-It turns the two calendars Berlin households receive every year into one import-ready CSV:
+It turns the pdf calendars generated on the trash collection companies' websites into one import-ready CSV.
+For example:
 
 - the **ALBA** "Abfallkalender" (Wertstoffe / Papier, text codes `WT` / `PT`)
 - the **BSR** "Abfuhrkalender" (Hausmüll / Biogut, read from the colored icons; shifted days marked with a warning triangle are taken as printed)
